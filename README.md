@@ -4,7 +4,7 @@
 
 ### Oi, eu sou o Paulo Dantas 👋
 
-Desenvolvedor independente com base em Full Stack. Hoje crio o **Império de Solveris**, um RPG 3D de fantasia feito em Godot e Blender.
+Desenvolvedor independente · criando o RPG 3D Império de Solveris (Godot + Blender + Claude)
 
 <br>
 
