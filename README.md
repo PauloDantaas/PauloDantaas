@@ -42,6 +42,10 @@ Desenvolvedor independente com base em Full Stack. Hoje crio o **Império de Sol
 - 💀 Dungeon com 5 andares prontos, de 20 planejados
 - 🛡️ Inventário, armaduras, árvore de habilidades e monstros que deixam itens
 
+**Como é feito**
+
+As ideias, a direção, os testes e as decisões são minhas. Desenvolvo com o **Claude**, a IA da Anthropic, como parceiro na programação e na modelagem. Alguns modelos e animações partem do Tripo AI e do Mixamo.
+
 > 🔒 O código do jogo é privado. As novidades do desenvolvimento aparecem por aqui.
 
 <br>
